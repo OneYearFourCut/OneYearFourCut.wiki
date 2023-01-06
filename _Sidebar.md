@@ -5,9 +5,10 @@
 - 🎨 [Mock up](https://www.figma.com/file/qGEHZZXYiv0G7QqTtcX4Wv/D25--%3C%EC%98%AC%ED%95%B4-%EB%84%A4%EC%BB%B7%3E?node-id=0%3A1&t=dyciLneKTySnYXns-1)
 - :file_folder: Database
 - [화면 정의서](https://docs.google.com/presentation/d/19IAVm0fbwZVYWTgT5qZZA_9-_QNzjsEAb_q1rgNx4e4/edit?usp=sharing)
-### 📚 Rule
+### 📚 규칙
 - Team Rule
 - Github Rule
 - Commit Convention
 - Coding Convention
-### :black_nib: Record
+### :black_nib: 회고
+[김오은 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EA%B9%80%EC%98%A4%EC%9D%80-%ED%9A%8C%EA%B3%A0)
