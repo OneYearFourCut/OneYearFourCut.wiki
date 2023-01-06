@@ -12,5 +12,4 @@
 - Coding Convention
 ### :black_nib: 회고
 [김오은 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EA%B9%80%EC%98%A4%EC%9D%80-%ED%9A%8C%EA%B3%A0)
-
 [황윤재 회고]()
