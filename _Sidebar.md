@@ -6,7 +6,7 @@
 - :file_folder: ERD
 - :memo: [화면 정의서](https://docs.google.com/presentation/d/19IAVm0fbwZVYWTgT5qZZA_9-_QNzjsEAb_q1rgNx4e4/edit?usp=sharing)
 ### 📚 규칙
-- Team Rule
+- [팀 규칙](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - [깃허브 규칙](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%98%AC%ED%95%B4-%EB%84%A4-%EC%BB%B7-Github-%EA%B7%9C%EC%B9%99)
 - Commit Convention
 - Coding Convention
