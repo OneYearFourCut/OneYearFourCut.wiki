@@ -13,6 +13,6 @@
 ### :black_nib: 회고
 [김오은 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EA%B9%80%EC%98%A4%EC%9D%80-%ED%9A%8C%EA%B3%A0)
 
-[황윤재 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%ED%9A%8C%EA%B3%A0-(%ED%99%A9%EC%9C%A4%EC%9E%AC))
+[황윤재 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%ED%99%A9%EC%9C%A4%EC%9E%AC-%ED%9A%8C%EA%B3%A0)
 
 [이원강 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%9D%B4%EC%9B%90%EA%B0%95-%ED%9A%8C%EA%B3%A0)
