@@ -1,10 +1,10 @@
 ### [:house: Home](https://github.com/OneYearFourCut/OneYearFourCut/wiki)
-### 📅 문서
+### 📅 기술 문서
 - 📖 기술스택
-- 📃 Feature List
+- 📃 [사용자 요구사항 정의서](https://docs.google.com/spreadsheets/d/1i3P9bttQiZ3rch3CRZqR4BSqJUrAbe_h4qx_ay7T7N4/edit?usp=sharing)
 - 🎨 [Mock up](https://www.figma.com/file/qGEHZZXYiv0G7QqTtcX4Wv/D25--%3C%EC%98%AC%ED%95%B4-%EB%84%A4%EC%BB%B7%3E?node-id=0%3A1&t=dyciLneKTySnYXns-1)
-- :file_folder: Database
-- [화면 정의서](https://docs.google.com/presentation/d/19IAVm0fbwZVYWTgT5qZZA_9-_QNzjsEAb_q1rgNx4e4/edit?usp=sharing)
+- :file_folder: ERD
+- :memo: [화면 정의서](https://docs.google.com/presentation/d/19IAVm0fbwZVYWTgT5qZZA_9-_QNzjsEAb_q1rgNx4e4/edit?usp=sharing)
 ### 📚 규칙
 - Team Rule
 - Github Rule
