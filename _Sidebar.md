@@ -8,8 +8,8 @@
 ### 📚 규칙
 - [팀 규칙](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - [깃허브 규칙](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%98%AC%ED%95%B4-%EB%84%A4-%EC%BB%B7-Github-%EA%B7%9C%EC%B9%99)
-- Commit Convention
-- Coding Convention
+- [커밋 컨벤션](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 ### :black_nib: 회고
 [김오은 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EA%B9%80%EC%98%A4%EC%9D%80-%ED%9A%8C%EA%B3%A0)
 
