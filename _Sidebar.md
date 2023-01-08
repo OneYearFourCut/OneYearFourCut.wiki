@@ -7,7 +7,7 @@
 - :memo: [화면 정의서](https://docs.google.com/presentation/d/19IAVm0fbwZVYWTgT5qZZA_9-_QNzjsEAb_q1rgNx4e4/edit?usp=sharing)
 ### 📚 규칙
 - [팀 규칙](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
-- [깃허브 규칙](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%98%AC%ED%95%B4-%EB%84%A4-%EC%BB%B7-Github-%EA%B7%9C%EC%B9%99)
+- [브랜치 규칙](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%98%AC%ED%95%B4-%EB%84%A4-%EC%BB%B7-Github-%EA%B7%9C%EC%B9%99)
 - [커밋 컨벤션](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### :black_nib: 회고
