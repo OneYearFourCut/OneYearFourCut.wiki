@@ -2,9 +2,10 @@
 ### 📅 기술 문서
 - 📖 기술스택
 - 📃 [사용자 요구사항 정의서](https://docs.google.com/spreadsheets/d/1i3P9bttQiZ3rch3CRZqR4BSqJUrAbe_h4qx_ay7T7N4/edit?usp=sharing)
-- 🎨 [Mock up](https://www.figma.com/file/qGEHZZXYiv0G7QqTtcX4Wv/D25--%3C%EC%98%AC%ED%95%B4-%EB%84%A4%EC%BB%B7%3E?node-id=0%3A1&t=dyciLneKTySnYXns-1)
+- 🎨 [목업](https://www.figma.com/file/qGEHZZXYiv0G7QqTtcX4Wv/D25--%3C%EC%98%AC%ED%95%B4-%EB%84%A4%EC%BB%B7%3E?node-id=0%3A1&t=dyciLneKTySnYXns-1)
 - :file_folder: ERD
 - :memo: [화면 정의서](https://docs.google.com/presentation/d/19IAVm0fbwZVYWTgT5qZZA_9-_QNzjsEAb_q1rgNx4e4/edit?usp=sharing)
+[📖API 명세서](http://ec2-43-200-124-243.ap-northeast-2.compute.amazonaws.com:8080/docs/index.html)
 ### 📚 규칙
 - [팀 규칙](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - [브랜치 규칙](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%98%AC%ED%95%B4-%EB%84%A4-%EC%BB%B7-Github-%EA%B7%9C%EC%B9%99)
