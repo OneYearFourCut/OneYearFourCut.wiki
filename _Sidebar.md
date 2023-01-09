@@ -12,8 +12,10 @@
 - [커밋 컨벤션](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### :black_nib: 회고
-[김오은 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EA%B9%80%EC%98%A4%EC%9D%80-%ED%9A%8C%EA%B3%A0)
+* 고대연 회고
+* [김오은 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EA%B9%80%EC%98%A4%EC%9D%80-%ED%9A%8C%EA%B3%A0)
+* 최담은 회고
 
-[황윤재 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%ED%99%A9%EC%9C%A4%EC%9E%AC-%ED%9A%8C%EA%B3%A0)
-
-[이원강 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%9D%B4%EC%9B%90%EA%B0%95-%ED%9A%8C%EA%B3%A0)
+* 백승필 회고
+* [이원강 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%9D%B4%EC%9B%90%EA%B0%95-%ED%9A%8C%EA%B3%A0)
+* [황윤재 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%ED%99%A9%EC%9C%A4%EC%9E%AC-%ED%9A%8C%EA%B3%A0)
