@@ -3,7 +3,7 @@
 - 📖 [기술 스택](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - 📃 [사용자 요구사항 정의서](https://docs.google.com/spreadsheets/d/1i3P9bttQiZ3rch3CRZqR4BSqJUrAbe_h4qx_ay7T7N4/edit?usp=sharing)
 - 🎨 [목업](https://www.figma.com/file/qGEHZZXYiv0G7QqTtcX4Wv/D25--%3C%EC%98%AC%ED%95%B4-%EB%84%A4%EC%BB%B7%3E?node-id=0%3A1&t=dyciLneKTySnYXns-1)
-- :file_folder: ERD
+- :file_folder: [ERD](https://www.erdcloud.com/d/hfJMew62iaefurpap)
 - :memo: [화면 정의서](https://docs.google.com/presentation/d/19IAVm0fbwZVYWTgT5qZZA_9-_QNzjsEAb_q1rgNx4e4/edit?usp=sharing)
 - [📖API 명세서](http://ec2-43-200-124-243.ap-northeast-2.compute.amazonaws.com:8080/docs/index.html)
 ### 📚 규칙
