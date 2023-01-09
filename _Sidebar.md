@@ -1,6 +1,6 @@
 ### [:house: Home](https://github.com/OneYearFourCut/OneYearFourCut/wiki)
 ### 📅 기술 문서
-- 📖 기술스택
+- 📖 [기술 스택](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - 📃 [사용자 요구사항 정의서](https://docs.google.com/spreadsheets/d/1i3P9bttQiZ3rch3CRZqR4BSqJUrAbe_h4qx_ay7T7N4/edit?usp=sharing)
 - 🎨 [목업](https://www.figma.com/file/qGEHZZXYiv0G7QqTtcX4Wv/D25--%3C%EC%98%AC%ED%95%B4-%EB%84%A4%EC%BB%B7%3E?node-id=0%3A1&t=dyciLneKTySnYXns-1)
 - :file_folder: ERD
