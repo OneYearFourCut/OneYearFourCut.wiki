@@ -12,7 +12,7 @@
 - [커밋 컨벤션](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### :black_nib: 회고
-* 고대연 회고
+* [고대연 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EA%B3%A0%EB%8C%80%EC%97%B0-%ED%9A%8C%EA%B3%A0) 
 * [김오은 회고](https://github.com/OneYearFourCut/OneYearFourCut/wiki/%EA%B9%80%EC%98%A4%EC%9D%80-%ED%9A%8C%EA%B3%A0)
 * 최담은 회고
 
